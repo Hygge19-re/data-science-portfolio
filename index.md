@@ -1,58 +1,70 @@
 # HUANG LINJIE — Data Science Portfolio
 
-**Student ID:** mc64240  |  **Class:** B  |  **University of Macau**
-
----
+**Class B · CISC7204 Data Science and Data Visualization · University of Macau**
 
 ## About Me
 
-I am a graduate student at the University of Macau studying data science. I enjoy turning messy datasets into clear, actionable insights — from framing the right research question to building reproducible analyses and communicating results through visualisation. My interests include exploratory data analysis, applied machine learning, and data-driven decision making.
+I am a graduate student at the University of Macau developing practical skills in data science and data visualisation. I enjoy turning a broad question into a reproducible workflow: obtaining documented data, checking its quality, choosing an appropriate analysis, and communicating what the evidence does and does not show. My current work focuses on exploratory data analysis, statistical thinking, and clear visual explanations for non-specialist audiences.
 
 ## Technical Skills
 
-| Area | Tools & Technologies |
+| Area | Tools and methods |
 |---|---|
-| **Languages** | Python, SQL, R (basic) |
-| **Data Analysis** | pandas, NumPy, scikit-learn, SciPy |
-| **Visualisation** | Matplotlib, Seaborn, Plotly |
-| **Notebooks & Docs** | Jupyter Notebook, JupyterLab, Markdown |
-| **Tools & Platforms** | Git, GitHub, GitHub Pages, VS Code, Excel |
-| **Concepts** | EDA, statistical inference, regression, classification, data cleaning |
+| Programming | Python, SQL, Markdown |
+| Data preparation | pandas, NumPy, data cleaning, dataset integration, missing-value checks |
+| Analysis | Exploratory data analysis, Pearson and Spearman correlation, regression foundations |
+| Visualisation | Matplotlib, Seaborn, Plotly, labelled static and animated charts |
+| Reproducibility | Jupyter Notebook, virtual environments, requirements files, Git, GitHub |
+| Communication | Data storytelling, research documentation, APA referencing, presentations |
 
----
+## Featured Project: Economic Development and Obesity
 
-## Project Showcase
+**A global cross-country and regional analysis from 1990 to 2024**
 
-### 📊 Factors Influencing Student Academic Performance
+### Research Question
 
-**Research question:** To what extent do study habits, attendance, and sleep patterns influence student exam performance, and which factors are most predictive?
+How has the relationship between GDP per capita and adult obesity prevalence across countries changed from 1990 to 2024, and how does this relationship vary across world regions?
 
-**Description:**
-This project analyses a synthetic dataset of 1,000 students to quantify how weekly study hours, attendance rate, sleep duration, prior scores, and parental education relate to final exam performance. The analysis uses exploratory data analysis, correlation analysis, and bivariate visualisation.
+### Approach
 
-**Key visualisation:**
+I used public aggregate data from the World Health Organization and World Bank, compiled by Our World in Data. The Python workflow validates country-year records, calculates annual Pearson and Spearman correlations, compares six OWID regions, and produces labelled visualisations. GDP per capita is measured in constant 2021 international dollars at purchasing power parity. Adult obesity is the share of adults aged 18 or above with BMI of at least 30 kg/m².
 
-![Correlation heatmap of student performance factors](correlation_heatmap.png)
+### Key Visualisation
 
-**Key findings:**
-- Prior academic performance is the strongest predictor of exam score (*r* = 0.60).
-- Weekly study hours have a moderate-to-strong positive relationship with scores (*r* = 0.53).
-- Attendance rate alone shows only a weak linear association (*r* = 0.14).
-- Students whose parents hold advanced degrees score slightly higher on average (~5 points).
+![Scatter plot showing GDP per capita and adult obesity prevalence across 186 countries in 2024](images/gdp_obesity_2024.svg)
 
-**Limitation:** The dataset is synthetic and generated from a known model, so results are illustrative rather than causal. Real-world confounders such as socioeconomic status and mental health are not modelled.
+In 2024, the analysis covered **186 countries**. Pearson's correlation using log10 GDP per capita was **0.381**, while Spearman's rank correlation was **0.428**. This is a moderate positive association rather than evidence that GDP alone determines obesity.
 
-**Project repository:** [https://github.com/Hygge19-re/data-science-project](https://github.com/Hygge19-re/data-science-project)
+### Change Over Time
 
-**Status:** ✅ Completed
+![Line chart of annual GDP and obesity correlations from 1990 to 2024](images/annual_correlation_1990_2024.svg)
 
----
+The Pearson log-GDP correlation changed from **0.418 in 1990** to **0.381 in 2024**. The Spearman correlation weakened from **0.630** to **0.428** over the same period. These are repeated cross-country comparisons, not estimates of within-country causal effects.
+
+### Regional Comparison
+
+![Bar chart comparing regional median adult obesity in 1990 and 2024](images/regional_obesity_1990_2024.svg)
+
+Oceania had the highest unweighted regional median in 2024 at **41.62%**, followed by North America at **34.92%**. Every region's median increased from 1990. North America and South America showed the largest median increases, approximately **23.66** and **22.29 percentage points** respectively.
+
+### Limitation
+
+This observational country-level analysis cannot establish causation or describe individual-level risk. GDP per capita omits income distribution and other social determinants of health. Regional medians are unweighted, and the available-country sample changes slightly across years. Balanced-panel and fixed-effects sensitivity checks are still needed.
+
+### Project Links and Status
+
+- [Open the project repository](https://github.com/Hygge19-re/data-science-project)
+- [Read the methodology, findings, and reproduction instructions](https://github.com/Hygge19-re/data-science-project#instructions-for-running-the-analysis)
+- **Status:** Ongoing. The core descriptive and correlation analysis is complete; fixed-effects and additional sensitivity analyses are planned.
+
+## Next Improvement
+
+I will test the analysis in a clean virtual environment, compare the available-case results with a balanced country panel, and add a within-country model before treating the work as the final semester-project version. I will also ask a classmate to identify the project's purpose, main finding, and limitation, then record and implement one specific improvement.
 
 ## Contact
 
-- **GitHub:** [github.com/Hygge19-re](https://github.com/Hygge19-re)
-- **Email:** [your-email@um.edu.mo](mailto:your-email@um.edu.mo)
+[GitHub: Hygge19-re](https://github.com/Hygge19-re)
 
 ---
 
-*Built with GitHub Pages · CISC7204 Practice 09 — Build Your Data Science Portfolio*
+Built with GitHub Pages for CISC7204. Data and visualisations attribute WHO, the World Bank and partner providers, and Our World in Data.
