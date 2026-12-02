@@ -57,6 +57,11 @@ This observational country-level analysis cannot establish causation or describe
 - [Read the methodology, findings, and reproduction instructions](https://github.com/Hygge19-re/data-science-project#instructions-for-running-the-analysis)
 - **Status:** Ongoing. The core descriptive and correlation analysis is complete; fixed-effects and additional sensitivity analyses are planned.
 
+## Course Assignments
+
+- [Assignment 01: King County house price prediction](https://github.com/Hygge19-re/assignment-01-king-county-housing) compares simple, multiple, polynomial, and Ridge linear models, lifting test R squared from 0.493 to 0.751.
+- [Assignment 02: Automobile sales during recessions](https://github.com/Hygge19-re/assignment-02-automobile-sales) uses Matplotlib, Seaborn, and a Plotly Dash dashboard to show how sales, advertising, prices, and unemployment shift in downturns.
+
 ## Next Improvement
 
 The workflow has been verified in a clean virtual environment. Next, I will compare the available-case results with a balanced country panel and add a within-country model before treating the work as the final semester-project version. I will also ask a classmate to identify the project's purpose, main finding, and limitation, then record and implement one specific improvement.
