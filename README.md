@@ -1,26 +1,26 @@
-# Data Science Portfolio — HUANG LINJIE (mc64240)
+# Data Science Portfolio — HUANG LINJIE
 
-This repository hosts my personal data science portfolio website, published via **GitHub Pages**.
+This public repository hosts my CISC7204 data science portfolio through GitHub Pages.
 
 ## Live Site
 
-👉 **[https://Hygge19-re.github.io/data-science-portfolio/](https://Hygge19-re.github.io/data-science-portfolio/)**
+<https://hygge19-re.github.io/data-science-portfolio/>
 
-## What's Inside
+## Featured Work
 
-- `index.md` — The main portfolio page (rendered by GitHub Pages)
-- `correlation_heatmap.png` — A key visualisation from the project
+The current showcase is **Economic Development and Obesity: A Global Cross-Country and Regional Analysis from 1990 to 2024**. It presents the research question, documented public-data sources, reproducible Python analysis, three visualisations, specific findings, limitations, and the current project status.
 
-## Related Repositories
+## Repository Contents
 
-- [data-science-project](https://github.com/Hygge19-re/data-science-project) — The full analysis code, dataset, and README for the student performance project.
+- `index.md` — portfolio introduction, technical skills, project narrative, findings, limitation, and links
+- `images/` — visualisations displayed on the website
 
-## How to Update
+## Related Repository
 
-1. Edit `index.md`
-2. Commit and push to the `main` branch
-3. GitHub Pages automatically rebuilds the live site (usually within 1 minute)
+[data-science-project](https://github.com/Hygge19-re/data-science-project) contains the analysis script, source data and metadata, dependency list, detailed README, and visual outputs.
 
----
+## Updating the Site
 
-*CISC7204 · Practice 09 · University of Macau*
+Edit `index.md` or the files in `images/`, commit to the `main` branch, and allow GitHub Pages to rebuild. After each update, verify the live page, image rendering, and repository links before sharing the URL.
+
+CISC7204 · Class B · University of Macau
