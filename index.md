@@ -59,7 +59,7 @@ This observational country-level analysis cannot establish causation or describe
 
 ## Next Improvement
 
-I will test the analysis in a clean virtual environment, compare the available-case results with a balanced country panel, and add a within-country model before treating the work as the final semester-project version. I will also ask a classmate to identify the project's purpose, main finding, and limitation, then record and implement one specific improvement.
+The workflow has been verified in a clean virtual environment. Next, I will compare the available-case results with a balanced country panel and add a within-country model before treating the work as the final semester-project version. I will also ask a classmate to identify the project's purpose, main finding, and limitation, then record and implement one specific improvement.
 
 ## Contact
 
